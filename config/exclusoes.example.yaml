@@ -1,0 +1,15 @@
+# Regras de exclusão do Relatório de Incidentes.
+
+# Incidentes com duração menor que isso (em minutos) são removidos.
+duracao_minima_minutos: 5
+
+# Incidentes "não relevantes". Cada regra precisa de pelo menos um filtro.
+# Se houver mais de um filtro na mesma regra, TODOS precisam bater (E lógico).
+# Filtros disponíveis:
+#   cliente:        nome exato do cliente (opcional)
+#   host:           nome exato do host (opcional)
+#   problem_contem: trecho do nome do problema, sem diferenciar maiúsculas (opcional)
+regras:
+  # - motivo: "Servidor em manutenção contínua"
+  #   cliente: "Cliente Exemplo"
+  #   host: "SRV-ServicoP01"

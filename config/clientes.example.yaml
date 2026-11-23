@@ -1,0 +1,11 @@
+# Um item por cliente.
+# "host_group" deve ser EXATAMENTE o nome do Host Group no Zabbix.
+clientes:
+  - nome: Cliente
+    host_group: "Host group name"
+  - nome: Cliente exemplo 2
+    host_group: "Host group name 2"        
+    slas:
+    - "SLA1 (Consolidated)"
+    - "SLA2 (Consolidated)"
+  

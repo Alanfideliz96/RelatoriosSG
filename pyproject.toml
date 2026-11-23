@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "relatorios"
+version = "0.1.0"
+description = "Geração automática de relatórios mensais a partir do Zabbix"
+requires-python = ">=3.10"
+dependencies = [
+    "requests",
+    "pandas",
+    "openpyxl",
+    "pyyaml",
+    "python-dotenv",
+    "pyjwt",       # assinatura do token da API do Apex Central (Trend Micro)
+    "tzdata",      # necessário no Windows para o fuso America/Sao_Paulo
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+# Cria o comando "relatorios" no terminal depois do "pip install -e ."
+[project.scripts]
+relatorios = "relatorios.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
